@@ -3,7 +3,7 @@ import { app } from "../../../scripts/app.js";
 // Configuration Constants
 const TAB_CONFIG = {
     width: 40,
-    height: 18,
+    height: 15,
     fontSize: 10,
     normalColor: "#0d0d0d",
     selectedColor: "#666666",
@@ -12,7 +12,7 @@ const TAB_CONFIG = {
     spacing: 10,
     offset: 16,
     labels: ["1", "2", "3"], // 3 tabs
-    yPosition: 4
+    yPosition: 6
 };
 
 app.registerExtension({
